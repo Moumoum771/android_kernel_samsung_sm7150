@@ -36,7 +36,6 @@ jobs:
       matrix:
         device:
           - { name: a70q, device2: a70, soc: sm6150 }
-          - { name: a71, device2: a71xxx, soc: sdmmagpie }
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
