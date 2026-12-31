@@ -6,5 +6,5 @@
 	url = https://github.com/maxsteeel/nomount
 [submodule "KernelSU"]
 	path = KernelSU
-	url = https://github.com/Moumoum771/SukiSU-Nova.git
-	branch = builtin
+	url = https://github.com/KernelSU-Next/KernelSU-Next.git
+	branch = legacy
